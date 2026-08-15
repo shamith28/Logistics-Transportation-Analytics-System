@@ -1,0 +1,5 @@
+database/snowflake_connection.py
+scratch/
+**/__pycache__/
+*.pyc
+.env
